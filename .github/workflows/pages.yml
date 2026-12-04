@@ -27,7 +27,14 @@ jobs:
       - name: 安装 APT 索引构建工具
         run: |
           sudo apt-get update
-          sudo apt-get install -y dpkg-dev
+          sudo apt-get install -y dpkg-dev python3-pil
+
+      - name: 生成软件源头像
+        run: |
+          python3 - <<'PY'
+          from PIL import Image
+          Image.open("assets/repo-avatar.jpg").convert("RGBA").save("CydiaIcon.png", format="PNG", optimize=True)
+          PY
 
       - name: 自动生成软件包索引和插件详情
         run: python3 scripts/build-repository.py
