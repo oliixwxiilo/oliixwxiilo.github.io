@@ -189,7 +189,7 @@ def write_depiction(package_id, control, meta, deb_size):
     icon_exists = bool(icon_path and (ROOT / icon_path).is_file())
     if icon_path and not icon_exists:
         print(f"提示：图标尚未上传，暂不加入索引：{icon_path}")
-    icon_url = public_url(Path(icon_path)) if icon_exists else control.get("Icon", "")
+    icon_url = (public_url(Path(icon_path)) + "?v=" + hash_file(ROOT / icon_path, "sha256")[:12]) if icon_exists else control.get("Icon", "")
 
     detail_views = [
         {"class": "DepictionHeaderView", "title": name},
@@ -346,7 +346,7 @@ def main():
             icon_url, depiction_url, sileo_url = write_depiction(package_id, control, meta, size)
         else:
             icon_path = meta.get("插件图标") or ""
-            icon_url = public_url(Path(icon_path)) if icon_path and (ROOT / icon_path).is_file() else control.get("Icon", "")
+            icon_url = (public_url(Path(icon_path)) + "?v=" + hash_file(ROOT / icon_path, "sha256")[:12]) if icon_path and (ROOT / icon_path).is_file() else control.get("Icon", "")
             depiction_url = public_url(Path("depictions") / package_id / "index.html")
             sileo_url = public_url(Path("depictions") / package_id / "depiction.json") + "?v=" + hash_file(depiction_file, "sha256")[:12]
         fields = dict(control)
