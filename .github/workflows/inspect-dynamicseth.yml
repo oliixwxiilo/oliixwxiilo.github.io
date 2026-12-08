@@ -1,0 +1,27 @@
+name: Inspect DynamicSeth package
+on:
+  push:
+    branches:
+      - work/dynamicseth-translation
+    paths:
+      - .github/workflows/inspect-dynamicseth.yml
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Stage original package
+        run: |
+          mkdir -p output
+          cp pool/main/xyz.cypwn.dynamicseth_1.0.3k_iphoneos-arm64.deb output/
+          sha256sum output/*.deb
+          dpkg-deb -I output/*.deb
+      - name: Upload original package
+        uses: actions/upload-artifact@v4
+        with:
+          name: dynamicseth-original-deb
+          path: output/*.deb
+          retention-days: 2
