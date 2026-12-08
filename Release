@@ -2,12 +2,23 @@ Origin: 丑象派
 Label: 丑象派
 Suite: stable
 Codename: stable
-Date: Wed, 25 Nov 2026 00:41:03 +0000
-Architectures: iphoneos-arm64
+Date: Tue, 08 Dec 2026 01:23:08 +0000
+Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Rootless iOS package repository
-
 MD5Sum:
- 3d0a7f4bfd30af967e6a95ff93486d03 571 Packages
+ 0f2ddbfd3e9f6c365402f3335010b09b 29686 Packages
+ 87bceed2672346fa855452c5a376932d 8230 Packages.gz
+ a4bf3253bae1e20e6ebde227d64cf142 7304 Packages.xz
+SHA1:
+ 4e75bb860831ad2b3c9b9ff4c0714723341af4cc 29686 Packages
+ a0e3a93b418ea61236fe5f70bead16cb40ae5067 8230 Packages.gz
+ bdf4f9ed160f2da52d787a731443af7413073d81 7304 Packages.xz
 SHA256:
- 9b917006dabf55019df4225fcd00fd036bb402cf2d1b6688253a2c63dd763bfb 571 Packages
+ 737a9e1aca10834299fd6764544d934a769460197767fd00411367b3b765ff99 29686 Packages
+ 0127e30f4d30cd3b4975cd0f3a5bef44e3dace1ad62b544c3b8ade280db8be12 8230 Packages.gz
+ d7aa536f340bbcd72a7bc1f6dec9eb3d9f32988ccef00319285156dde35c43f9 7304 Packages.xz
+SHA512:
+ 4b85802e91a012ab69adbdf8a2d0048f269c0a6c208307eebfaa9cb76161005fb9722e5a3c3753c7e9389c1dfae60d08a56d22e6c1c483477fc69f9f2d952a6b 29686 Packages
+ f554ec1afd3e9f1a4975f09d7be8d252c78fab1d1f924bcc77cf6d40dd6165d7cc03b92cb56c66b35308e992d8a3b2c1462ce07e44aebc9f8757628e6237f53c 8230 Packages.gz
+ 22c682b7751d83066e3487434eb0d3ccfc8f5037487e245410b48e5e8cc6bc752ff2e40a1cb80de28617b79fe2a086e880f1b34e62bc870093b0f7111c4de095 7304 Packages.xz

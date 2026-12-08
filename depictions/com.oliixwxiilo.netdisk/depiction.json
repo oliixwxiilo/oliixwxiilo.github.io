@@ -1,0 +1,55 @@
+{
+  "minVersion": "0.4",
+  "tintColor": "#D65A45",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "百度网盘"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "百度网盘解锁部分会员，仅供交流使用，请勿非法传播用于商业目的"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "当前版本",
+          "text": "1.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "安装包大小",
+          "text": "55.3 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持的系统",
+          "text": "安装包未注明"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64e"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "暂无更新日志"
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView",
+  "headerImage": "https://oliixwxiilo.github.io/assets/icons/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98.png?v=c1b288f8f635"
+}

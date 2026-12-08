@@ -1,0 +1,75 @@
+{
+  "minVersion": "0.4",
+  "tintColor": "#D65A45",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "键盘增强"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "可安装也可提取dylib注入屏蔽越狱的app，使你的键盘拥有更多的扩展功能，长按底部第一个按钮弹出设置项，历史带三个粘贴板接口，1.0为默认四个快捷键，2.0为默认五个快捷键，3.0为默认五个快捷键，横屏默认隐藏，仅供交流使用，请勿非法传播用于商业目的"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "当前版本",
+          "text": "3.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "安装包大小",
+          "text": "13.7 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持的系统",
+          "text": "15.0 - 26.0.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "3.0"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 默认五个快捷键\n- 新增横屏隐藏功能"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.0"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 默认五个快捷键"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 默认四个快捷键"
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView",
+  "headerImage": "https://oliixwxiilo.github.io/assets/icons/%E9%94%AE%E7%9B%98%E5%A2%9E%E5%BC%BA.png?v=84b26f9a9364"
+}

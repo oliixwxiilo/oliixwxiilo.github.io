@@ -1,0 +1,113 @@
+Package: com.bvn.niceios.rl
+Name: NiceIOS VIP
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: 离线授权，NiceBarX、Nice真灵动岛，适用于iOS15.0 - 17.0，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: BVN
+Author: BVN
+Section: 插件
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: pool/main/com.bvn.niceios.rl_1.0.0_iphoneos-arm64e.deb
+Size: 31580
+MD5sum: 2034495db68492e8d0bd7079247785be
+SHA1: 84972214789913c4b6ba7d2103bf849aeca21fd0
+SHA256: ccc9c3086916b4d28a272cdca85e2f0e8c9b7b44bdd17cbca923ff07c71f57ca
+Icon: https://oliixwxiilo.github.io/assets/icons/NiceIOS%20VIP.png?v=9d2b6ed31775
+Depiction: https://oliixwxiilo.github.io/depictions/com.bvn.niceios.rl/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.bvn.niceios.rl/depiction.json?v=469439153cec
+
+Package: com.dafeiyu.keybar
+Name: KeyBar 键盘栏
+Version: 2.0.29
+Architecture: iphoneos-arm64e
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+  打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+  设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+  支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+  仅供本人自己使用。如安装出现问题请卸载。
+Maintainer: 大飞鱼
+Author: 大飞鱼
+Section: 插件
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: pool/main/com.dafeiyu.keybar_2.0.29_iphoneos-arm64e.deb
+Size: 113608
+MD5sum: ad12e2409cc4df718af679ff1503f567
+SHA1: 9037f85a6bcbd6d988e83ebcc147782b2a4af755
+SHA256: 3154a4e6c5a586e5b64b25409af1ff0438dc02d17366ba132683bf9595f6fc7e
+Icon: https://oliixwxiilo.github.io/assets/icons/KeyBar%20%E9%94%AE%E7%9B%98%E6%A0%8F.png?v=982b0214f74a
+Depiction: https://oliixwxiilo.github.io/depictions/com.dafeiyu.keybar/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.dafeiyu.keybar/depiction.json?v=99873daaaad6
+
+Package: com.oliixwxiilo.n95
+Name: N95
+Version: 4.4
+Architecture: iphoneos-arm64e
+Description: N95简体中文包，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: oliixwxiilo
+Author: oliixwxiilo
+Section: 汉化包
+Depends: mobilesubstrate
+Filename: pool/main/com.oliixwxiilo.n95_4.4_iphoneos-arm64e.deb
+Size: 2088
+MD5sum: 62590d65cadba6facd1c9cf9ed00d671
+SHA1: 665827058462ac61a065ff77843e05bbfd6decba
+SHA256: 546abb697dfedf63a092164973553164c82ace985901ce68d2cd903fd41997b1
+Icon: https://oliixwxiilo.github.io/assets/icons/N95.png?v=97723a80e3f1
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.n95/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.n95/depiction.json?v=f7087eea1617
+
+Package: com.oliixwxiilo.netdisk
+Name: 百度网盘
+Version: 1.0
+Architecture: iphoneos-arm64e
+Description: 百度网盘解锁部分会员，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: oliixwxiilo
+Author: oliixwxiilo
+Section: 插件
+Filename: pool/main/com.oliixwxiilo.netdisk_1.0_iphoneos-arm64e.deb
+Size: 56664
+MD5sum: a491e1e691b05330bd32060a6c5629c2
+SHA1: 770f123d915a3acf250c81ed8cae1014bb553a62
+SHA256: 3284493159653bb22f3bd9f61ed63b7de90b78b45c4cc9569b19b07afd16ec7f
+Icon: https://oliixwxiilo.github.io/assets/icons/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98.png?v=c1b288f8f635
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.netdisk/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.netdisk/depiction.json?v=a05a657a8fe6
+Priority: optional
+Pre-Depends: rootless-compat(>= 0.9)
+
+Package: com.oliixwxiilo.textreplace
+Name: 替换文本字符
+Version: 1.0
+Architecture: iphoneos-arm64e
+Description: 双指长按界面弹出替换弹窗，目前只注入了com.apple.Preferences，需要注入别的自行添加，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: oliixwxiilo
+Author: oliixwxiilo
+Section: 插件
+Filename: pool/main/com.oliixwxiilo.textreplace_1.0_iphoneos-arm64e.deb
+Size: 27888
+MD5sum: a2f74ecb8dfdc0046b59c713645b45d6
+SHA1: 272adbef0dc85bcc1d98883514210ccadb2a6350
+SHA256: dbbf18859706f60bd323ebb4746acf060206d8b6b429a6371c35d726b9a71bfc
+Icon: https://oliixwxiilo.github.io/assets/icons/%E6%9B%BF%E6%8D%A2%E6%96%87%E6%9C%AC%E5%AD%97%E7%AC%A6.png?v=8170de376141
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.textreplace/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.textreplace/depiction.json?v=2d924b187672
+Pre-Depends: rootless-compat(>= 0.9)
+
+Package: com.oliixwxiilo.trollopenjb
+Name: TrollOpen
+Version: 1.5.2+offline.5
+Architecture: iphoneos-arm64e
+Description: 内置离线版，在16系统隐根状态测试正常，其他系统自测，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: 一刀
+Author: 一刀
+Section: 插件
+Depends: firmware (>= 15.0),mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.altlist, com.opa334.libsandy
+Filename: pool/main/com.oliixwxiilo.trollopenjb_1.5.2+offline.5_iphoneos-arm64e.deb
+Size: 17072428
+MD5sum: 380e1ae798995fa3efb11900f2a93d53
+SHA1: 656641f0b1523ace69fab18853751a8eabe62707
+SHA256: ebc00eab31e0da6eca00fe9769eac11bec64b4d7944fda0fe43ac047ca660ae3
+Icon: https://oliixwxiilo.github.io/assets/icons/TrollOpen.png?v=cbd3c7431c8b
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.trollopenjb/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.trollopenjb/depiction.json?v=98dc75ef3b60
+

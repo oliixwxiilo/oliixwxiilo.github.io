@@ -1,0 +1,55 @@
+{
+  "minVersion": "0.4",
+  "tintColor": "#D65A45",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "元书输入法"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "元书输入法解锁会员，仅供交流使用，请勿非法传播用于商业目的"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "当前版本",
+          "text": "1.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "安装包大小",
+          "text": "55.8 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持的系统",
+          "text": "安装包未注明"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "暂无更新日志"
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView",
+  "headerImage": "https://oliixwxiilo.github.io/assets/icons/%E5%85%83%E4%B9%A6%E8%BE%93%E5%85%A5%E6%B3%95.png?v=15f911e09e39"
+}

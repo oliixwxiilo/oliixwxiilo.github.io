@@ -1,0 +1,55 @@
+{
+  "minVersion": "0.4",
+  "tintColor": "#D65A45",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "N95"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "N95简体中文包，仅供交流使用，请勿非法传播用于商业目的"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "当前版本",
+          "text": "4.4"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "安装包大小",
+          "text": "2.0 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持的系统",
+          "text": "安装包未注明"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64e"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "暂无更新日志"
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView",
+  "headerImage": "https://oliixwxiilo.github.io/assets/icons/N95.png?v=97723a80e3f1"
+}

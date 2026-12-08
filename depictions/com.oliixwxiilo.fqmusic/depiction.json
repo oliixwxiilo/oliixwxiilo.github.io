@@ -1,0 +1,55 @@
+{
+  "minVersion": "0.4",
+  "tintColor": "#D65A45",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "番茄音乐"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "番茄音乐解锁会员，修改底栏交互，去除短剧跟领现金按钮，去除我的界面广告占位，仅供交流使用，请勿非法传播用于商业目的"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "当前版本",
+          "text": "1.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "安装包大小",
+          "text": "10.6 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持的系统",
+          "text": "安装包未注明"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "暂无更新日志"
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView",
+  "headerImage": "https://oliixwxiilo.github.io/assets/icons/%E7%95%AA%E8%8C%84%E9%9F%B3%E4%B9%90.png?v=371a6b490a78"
+}

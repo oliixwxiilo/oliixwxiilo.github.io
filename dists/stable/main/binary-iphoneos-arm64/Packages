@@ -1,15 +1,451 @@
+Package: cn.llld.skineditor
+Name: 皮肤编辑器
+Version: 0.1.11
+Architecture: iphoneos-arm64
+Description: 百度/微信输入法皮肤可视化编辑器，系统配置预览或改图
+Maintainer: 来了老弟
+Author: 来了老弟
+Section: 实用工具
+Depends: firmware (>= 14.0)
+Filename: pool/main/cn.llld.skineditor_0.1.11_iphoneos-arm64.deb
+Size: 1161200
+MD5sum: dbee1eaac475fe09287f426aa5b4d542
+SHA1: 0e42d75585aa5c5a9aa28a724055c4232ea5a88e
+SHA256: 96ee718e89b3486d6ab437b4e0f535934cfba2772b10d14bfa8bb32ef4d9c4c0
+Icon: https://oliixwxiilo.github.io/assets/icons/%E7%9A%AE%E8%82%A4%E7%BC%96%E8%BE%91%E5%99%A8.png?v=2cbfd7c42a6a
+Depiction: https://oliixwxiilo.github.io/depictions/cn.llld.skineditor/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/cn.llld.skineditor/depiction.json?v=1a77f6a52984
+Tag: purpose::uikit, compatible::ios14
+
+Package: com.dafei.terminal
+Name: DFTerminal
+Version: 2.0.0
+Architecture: iphoneos-arm64
+Description: 现代化 iOS 终端，支持多标签、主题、中文/emoji、复制粘贴、双指缩放和本地 AI 辅助。仅供交流使用，请勿非法传播用于商业目的
+Maintainer: DaFei
+Author: DaFei
+Section: 终端工具
+Depends: firmware (>= 14.0), libvterm-bin (>= 0.1)
+Filename: pool/main/com.dafei.terminal_2.0.0_iphoneos-arm64.deb
+Size: 181928
+MD5sum: b9c4af29df11f0520495bc0fed31b4d7
+SHA1: d13f85c59603459b84ca80c8dc36d52ad400aa14
+SHA256: 28f2ef4f158f85f60bfe782d967e0c059d19aad9faded883fa99677061565afd
+Icon: https://oliixwxiilo.github.io/assets/icons/DFTerminal.png?v=60c6858f2245
+Depiction: https://oliixwxiilo.github.io/depictions/com.dafei.terminal/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.dafei.terminal/depiction.json?v=8cd69ebbf696
+
+Package: com.keybar.touchbridge
+Name: KeyBar 键盘栏 补丁
+Version: 0.1
+Architecture: iphoneos-arm64
+Description: 26键候选栏显示工具栏，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: oliixwxiilo
+Author: oliixwxiilo
+Section: 插件
+Depends: mobilesubstrate
+Filename: pool/main/com.keybar.touchbridge_0.1_iphoneos-arm64.deb
+Size: 14496
+MD5sum: a84246ecb74ae8df11054a14585b23a3
+SHA1: ee853d51b09fff560d877af9aa1ae624e1498023
+SHA256: 2ce638b369775d2ecae9a0601fb0de6b1578b118ddf703fc82a9d46d40bdc824
+Icon: https://oliixwxiilo.github.io/assets/icons/KeyBar%20%E9%94%AE%E7%9B%98%E6%A0%8F%20%E8%A1%A5%E4%B8%81.png?v=982b0214f74a
+Depiction: https://oliixwxiilo.github.io/depictions/com.keybar.touchbridge/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.keybar.touchbridge/depiction.json?v=40228fe33fef
+
+Package: com.oliixwxiilo.classdumptweak
+Name: ClassDumpTweak
+Version: 3.7.0-1
+Architecture: iphoneos-arm64
+Description: 运行时类导出工具，带悬浮球界面。新增快手Kwaipilot AI支持，支持Claude API格式，自行修改注入，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: xwzios
+Author: xwzios
+Section: 插件
+Filename: pool/main/com.oliixwxiilo.classdumptweak_3.7.0-1_iphoneos-arm64.deb
+Size: 270316
+MD5sum: 917c5abf9fb357fc9cae3e752e4e2024
+SHA1: 21125292c5f7d53bca1904beb1b1df4ef496c366
+SHA256: a7fe45d94327de2307ca4df5ad2b26086ef93069eaabda060331459653f1f20f
+Icon: https://oliixwxiilo.github.io/assets/icons/ClassDumpTweak.png?v=c4b68c42936f
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.classdumptweak/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.classdumptweak/depiction.json?v=089655300e89
+
 Package: com.oliixwxiilo.fqmusic
+Name: 番茄音乐
 Version: 1.0
 Architecture: iphoneos-arm64
+Description: 番茄音乐解锁会员，修改底栏交互，去除短剧跟领现金按钮，去除我的界面广告占位，仅供交流使用，请勿非法传播用于商业目的
 Maintainer: oliixwxiilo
+Author: oliixwxiilo
+Section: 插件
 Depends: mobilesubstrate
 Filename: pool/main/com.oliixwxiilo.fqmusic_1.0_iphoneos-arm64.deb
-Size: 6164
-MD5sum: 4107c231379f7b8b1ee996db6c95fbbd
-SHA1: b542644c06e807eec8e85b1b76b3a4091f7990cb
-SHA256: 53bfa2b6f83870164d57758c6f317155791d4e1c7ee776a6bb6a3d754d939c75
-Section: Tweaks
-Description: 番茄音乐解锁会员，修改底栏交互，去除短剧跟领现金按钮，仅供交流使用，请勿非法传播用于商业目的
+Size: 10872
+MD5sum: c8a1190f369a72ac4af6c76c84feada8
+SHA1: a3b5e848186b174fa827b272bcebc7d193a983a7
+SHA256: 4da51ebb3b1641c07437ccc948bffd2b4ade4eb989860d249b03f558f2b46e45
+Icon: https://oliixwxiilo.github.io/assets/icons/%E7%95%AA%E8%8C%84%E9%9F%B3%E4%B9%90.png?v=371a6b490a78
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.fqmusic/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.fqmusic/depiction.json?v=7bb58cea603e
+
+Package: com.oliixwxiilo.hamster
+Name: 元书输入法
+Version: 1.1
+Architecture: iphoneos-arm64
+Description: 元书输入法解锁会员，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: oliixwxiilo & iOSkuka
+Author: oliixwxiilo & iOSkuka
+Section: 插件
+Filename: pool/main/com.oliixwxiilo.hamster_1.1_iphoneos-arm64.deb
+Size: 57092
+MD5sum: 0ef307293d3a5b88371ccff32cc338cb
+SHA1: 75666c78f837417239db41379a63dc14cd4ffe82
+SHA256: c061c37f9a91e3fe3a43c87cb5082066279017d6643e053d0cc00e90f91dc16a
+Icon: https://oliixwxiilo.github.io/assets/icons/%E5%85%83%E4%B9%A6%E8%BE%93%E5%85%A5%E6%B3%95.png?v=15f911e09e39
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.hamster/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.hamster/depiction.json?v=0347630172b1
+
+Package: com.oliixwxiilo.ireadercity
+Name: 万年历
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: 万年历解锁会员，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: gekuGou
+Author: gekuGou
+Section: 插件
+Filename: pool/main/com.oliixwxiilo.ireadercity_1.0_iphoneos-arm64.deb
+Size: 27624
+MD5sum: 67a9a52d2f44c935ef53621f06a55c1c
+SHA1: b7a978ef7a585f0fd52bb59eb4f736795864ab1a
+SHA256: c4b013d9eb871566a89b8043052dc2c5b6b2fb6a3c0516991778a008b56cd3c3
+Icon: https://oliixwxiilo.github.io/assets/icons/%E4%B8%87%E5%B9%B4%E5%8E%86.png?v=38655901c7ea
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.ireadercity/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.ireadercity/depiction.json?v=e467dddbaeef
+
+Package: com.oliixwxiilo.keyboard
+Name: 键盘增强
+Version: 3.0
+Architecture: iphoneos-arm64
+Description: 可安装也可提取dylib注入屏蔽越狱的app，使你的键盘拥有更多的扩展功能，长按底部第一个按钮弹出设置项，历史带三个粘贴板接口，1.0为默认四个快捷键，2.0为默认五个快捷键，3.0为默认五个快捷键，横屏默认隐藏，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: oliixwxiilo
+Author: wkk & oliixwxiilo
+Section: 插件
+Filename: pool/main/com.oliixwxiilo.keyboard_3.0_iphoneos-arm64.deb
+Size: 14076
+MD5sum: 610adacafc1d66313936b4a818fbf821
+SHA1: a38e7c49c628b9effa3386a007d0a784dc5d9759
+SHA256: 989851640951c945f313887b8c8483d695bd1c6ce728eae0ddbf330f59accb71
+Icon: https://oliixwxiilo.github.io/assets/icons/%E9%94%AE%E7%9B%98%E5%A2%9E%E5%BC%BA.png?v=84b26f9a9364
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.keyboard/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.keyboard/depiction.json?v=ff50d14f3922
+
+Package: com.oliixwxiilo.little16
+Name: Little16
+Version: 1.0.4
+Architecture: iphoneos-arm64
+Description: 为非全面屏手机带来iPhoneX手势、iPad Dock栏、状态栏以及锁屏快捷按钮，此版本为修改版，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: oliixwxiilo
+Author: oliixwxiilo & michaelmelita1
+Section: 插件
+Depends: mobilesubstrate, preferenceloader
+Filename: pool/main/com.oliixwxiilo.little16_1.0.4_iphoneos-arm64.deb
+Size: 26352
+MD5sum: fd7a15b73f11ad49185fdc526f316a62
+SHA1: 6fd16972b6f301d9d64f64705226e272cd37c4b0
+SHA256: 468b392e5defc64369281b88c10a8be6993f765b97eae848a5924f52f5fe4d6a
+Icon: https://oliixwxiilo.github.io/assets/icons/Little16.png?v=f6a9c0c1cd16
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.little16/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.little16/depiction.json?v=6724e2a3cb31
+
+Package: com.oliixwxiilo.toolsEric
+Name: ToolsEric Pro
+Version: 2.0.6
+Architecture: iphoneos-arm64
+Description: ToolsEric Pro 是一款集网络监听、HTTPS/WebSocket 抓包、加密解密、正则分析、Runtime 检查、Hook 调试、URL 拦截、JSON 查看、设备模拟、虚拟定位、App 权限管理、应用保护、数据清理、Filza 文件管理 于一体的 iOS 专业分析工具。支持 AES/DES/RSA/SM 系列算法、Base64/Hex/UTF8 编解码、文件导入导出、Objective-C Runtime 分析、VC 生命周期追踪、类/方法/Ivar 查看、智能正则识别、请求响应分析 等功能，为 iOS 逆向分析、Hook 开发、安全测试及应用调试提供一站式解决方案。悬浮按钮弹出方式：注入你的app内，屏幕上写个v自动弹出，10s后自动隐藏。自行修改注入，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: Eric
+Author: Eric
+Section: 实用工具
+Depends: mobilesubstrate
+Filename: pool/main/com.oliixwxiilo.toolsEric_2.0.6_iphoneos-arm64.deb
+Size: 2252064
+MD5sum: 28f697ca5a96b30d1d8b34f37d22d703
+SHA1: 43f444e2633e59cc931d2ea56073dc4110e64cda
+SHA256: a791bd5c57cd2be3c7e28a27f306709ab47c17d5945ae5a122123ed36a35c95a
+Icon: https://oliixwxiilo.github.io/assets/icons/ToolsEric%20Pro.png?v=b20270aced52
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.toolsEric/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.toolsEric/depiction.json?v=73f3a5da274d
+
+Package: com.safariexpand.color
+Name: SafariExpandColor
+Version: 0.1
+Architecture: iphoneos-arm64
+Description: 禁止Safari给第三方扩展应用图标上色，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: oliixwxiilo
 Author: oliixwxiilo
-Name: 番茄音乐
+Section: 插件
+Depends: mobilesubstrate
+Filename: pool/main/com.safariexpand.color_0.1_iphoneos-arm64.deb
+Size: 3208
+MD5sum: afaa9dc625b702cf989855c7b478fec1
+SHA1: d2093ab78f381d21be7f6f9958cc661234097260
+SHA256: 8677fb40af6450aadf5dcc4fba1d3145f236a38114ccb0ca62f7159857f79060
+Icon: https://oliixwxiilo.github.io/assets/icons/SafariExpandColor.png?v=86981e43d2d5
+Depiction: https://oliixwxiilo.github.io/depictions/com.safariexpand.color/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.safariexpand.color/depiction.json?v=3371fa4e979d
+
+Package: com.subtranslomatic.menu
+Name: Translomatic MenuCN
+Version: 0.1
+Architecture: iphoneos-arm64
+Description: 替换Translomatic在文字菜单中显示为翻译，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: oliixwxiilo
+Author: oliixwxiilo
+Section: 插件
+Depends: mobilesubstrate
+Filename: pool/main/com.subtranslomatic.menu_0.1_iphoneos-arm64.deb
+Size: 3892
+MD5sum: 63efb0124f3042a6708d6dd7f2704176
+SHA1: 78d0a8519fb53c5292529946e2f34c9696609ff8
+SHA256: aa747d50ca4106904fa5d04ff6566b4ef6f41e12f04ce87bcc19646bd4e7c896
+Icon: https://oliixwxiilo.github.io/assets/icons/Translomatic%20MenuCN.png?v=a9afa5058def
+Depiction: https://oliixwxiilo.github.io/depictions/com.subtranslomatic.menu/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.subtranslomatic.menu/depiction.json?v=73e0d83ef965
+
+Package: xyz.cypwn.dynamicseth
+Name: DynamicSeth
+Version: 1.0.3k
+Architecture: iphoneos-arm64
+Description: DynamicSeth 是一个非常酷的调整，可以为运行 iOS 15-26 的有或没有刘海的设备提供动态岛体验，我猜你可以将其称为动态刘海。它有很多功能，而且每一项功能都是完全可定制的。由julioverne破解，简单汉化，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: CyPwn
+Author: Whoops!
+Section: 插件
+Depends: firmware (>= 15.0), firmware (<< 28.0), mobilesubstrate, preferenceloader
+Filename: pool/main/xyz.cypwn.dynamicseth_1.0.3k_iphoneos-arm64.deb
+Size: 542966
+MD5sum: f350f958d1444c6063b989967160f241
+SHA1: 29a8a7cbcbf762cbf8976fd086b766adbc73fa07
+SHA256: 5ee583a7fc473e4c7bb72e0336812ac42a038ffb4c81c52c64fa471f355d2488
+Icon: https://oliixwxiilo.github.io/assets/icons/DynamicSeth.png?v=7271c021a31d
+Depiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.dynamicseth/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.dynamicseth/depiction.json?v=47deb6f29ed6
+
+Package: xyz.cypwn.killbackground13
+Name: KillBackground13
+Version: 1.1.4k
+Architecture: iphoneos-arm64
+Description: 一键清理后台，破解版！
+Maintainer: CyPwn
+Author: ichitaso
+Section: 插件
+Depends: mobilesubstrate, preferenceloader, firmware (>= 13.0)
+Filename: pool/main/xyz.cypwn.killbackground13_1.1.4k_iphoneos-arm64.deb
+Size: 307000
+MD5sum: 0ad58b909138bf60ca22b0e299cea5d4
+SHA1: b1d7ccdadd718405770f7592824c819e9bb43565
+SHA256: ea6171370b6ce69f7e8cfeb6ea7d125181d23157a633f93e5d46dcb1e9cb691b
+Icon: https://oliixwxiilo.github.io/assets/icons/KillBackground13.png?v=356c5c7c8b55
+Depiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.killbackground13/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.killbackground13/depiction.json?v=1c8c24992b46
+
+Package: xyz.cypwn.lasso
+Name: Lasso
+Version: 1.2.0k
+Architecture: iphoneos-arm64
+Description: 集局部框选截图、悬浮置顶截图、滚动长截图、图片标注、屏幕录制、通话录音、本地离线OCR识别、音频本地转文字于一身；全部识别运算在本机完成，不上传云端。仅简单汉化，由Billie破解，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: CyPwn
+Author: AADiOS
+Section: 插件
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: pool/main/xyz.cypwn.lasso_1.2.0k_iphoneos-arm64.deb
+Size: 10912520
+MD5sum: 1638fe8923df6522eefceb2b3c497442
+SHA1: 88ca032a3dff188ebdc7c352f2393e28e76b2ef6
+SHA256: bf4ff855edf86b2fc28753fbd057ead6da51888adb6dbd2f94e66875b7e034b2
+Icon: https://oliixwxiilo.github.io/assets/icons/Lasso.png?v=f21afd85d46c
+Depiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.lasso/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.lasso/depiction.json?v=927cd3759c66
+
+Package: xyz.cypwn.panoramicview
+Name: PanoramicView
+Version: 1.2.5k
+Architecture: iphoneos-arm64
+Description: 让两个应用程序保持全尺寸打开，并通过一次滑动在它们之间移动。一个占据了整个屏幕，而另一个则在边缘等待，由trwmd34破解，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: CyPwn
+Author: 82Flex
+Section: 插件
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: pool/main/xyz.cypwn.panoramicview_1.2.5k_iphoneos-arm64.deb
+Size: 932272
+MD5sum: 888e611b73c25899fc2ebce8d5b72e22
+SHA1: 032ef76136519331e0786963026803846d69ff06
+SHA256: a85995f59d42b357a3b8a23884543d5f833d3a8d6e5ce1567072d16e7d18ac9c
+Icon: https://oliixwxiilo.github.io/assets/icons/PanoramicView.png?v=6699bf19c394
+Depiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.panoramicview/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.panoramicview/depiction.json?v=a5426f2c198d
+
+Package: xyz.cypwn.tethera
+Name: Tethera
+Version: 1.3.0k
+Architecture: iphoneos-arm64
+Description: 在iPhone上启用个人热点，由trwmd34破解。仅供交流使用，请勿非法传播用于商业目的
+Maintainer: CyPwn
+Author: AADiOS
+Section: 插件
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: pool/main/xyz.cypwn.tethera_1.3.0k_iphoneos-arm64.deb
+Size: 2449212
+MD5sum: cc0d68487bd11c831885fbd66930f7fa
+SHA1: 5b9c31e8311974e075062337e92ef3e768945107
+SHA256: 752d07b3c3e7cc3354ba6fe3ef1db8bf390778e47f91fd1c739be6bc13277cf8
+Icon: https://oliixwxiilo.github.io/assets/icons/Tethera.png?v=a0c687881136
+Depiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.tethera/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.tethera/depiction.json?v=d423a92882da
+
+Package: com.oliixwxiilo.keyboard
+Name: 键盘增强
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: 可安装也可提取dylib注入屏蔽越狱的app，使你的键盘拥有更多的扩展功能，长按底部第一个按钮弹出设置项，历史带三个粘贴板接口，1.0为默认四个快捷键，2.0为默认五个快捷键，3.0为默认五个快捷键，横屏默认隐藏，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: wkk
+Author: wkk
+Section: 插件
+Filename: pool/old/com.oliixwxiilo.keyboard_1.0_iphoneos-arm64.deb
+Size: 13736
+MD5sum: 7847f29ec40ff51fcc75d63024f23bbc
+SHA1: b24856bd8399d6b2dc8e884e104471d6da05e78a
+SHA256: 627270f433bfc47c5f2ab1d3cccfa4cb205b0d7457add90a932c5b868253db9d
+Icon: https://oliixwxiilo.github.io/assets/icons/%E9%94%AE%E7%9B%98%E5%A2%9E%E5%BC%BA.png?v=84b26f9a9364
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.keyboard/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.keyboard/depiction.json?v=ff50d14f3922
+Priority: optional
+
+Package: com.oliixwxiilo.keyboard
+Name: 键盘增强
+Version: 2.0
+Architecture: iphoneos-arm64
+Description: 可安装也可提取dylib注入屏蔽越狱的app，使你的键盘拥有更多的扩展功能，长按底部第一个按钮弹出设置项，历史带三个粘贴板接口，1.0为默认四个快捷键，2.0为默认五个快捷键，3.0为默认五个快捷键，横屏默认隐藏，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: wkk & oliixwxiilo
+Author: wkk & oliixwxiilo
+Section: 插件
+Filename: pool/old/com.oliixwxiilo.keyboard_2.0_iphoneos-arm64.deb
+Size: 13824
+MD5sum: 36cbc3b81bc42b41de1c8c47375daed2
+SHA1: a3324adbdbb5940474a333cf9cf992e87e91d0a9
+SHA256: e8b268c1488e0ed2e32d49bf02880c7303e8861a91ab923b9ea4fc5cf047ea1f
+Icon: https://oliixwxiilo.github.io/assets/icons/%E9%94%AE%E7%9B%98%E5%A2%9E%E5%BC%BA.png?v=84b26f9a9364
+Depiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.keyboard/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/com.oliixwxiilo.keyboard/depiction.json?v=ff50d14f3922
+
+Package: xyz.cypwn.dynamicseth
+Name: DynamicSeth
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Description: DynamicSeth 是一个非常酷的调整，可以为运行 iOS 15-26 的有或没有刘海的设备提供动态岛体验，我猜你可以将其称为动态刘海。它有很多功能，而且每一项功能都是完全可定制的。由trwmd34破解，简单汉化，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: CyPwn
+Author: Whoops! <babagranny69@gmail.com>
+Section: 插件
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate | ellekit, preferenceloader
+Filename: pool/old/xyz.cypwn.dynamicseth_1.0.1_iphoneos-arm64.deb
+Size: 357356
+MD5sum: 535e63f57ed76fc777d1602ddfce93f9
+SHA1: 279905baadbb65ea9421a7269ee972a47c93cb96
+SHA256: 44772a9ec76ba625a3be6e55a6d9d11bd53476a2b463cc8ae71d0634a56056a3
+Icon: https://oliixwxiilo.github.io/assets/icons/DynamicSeth.png?v=7271c021a31d
+Depiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.dynamicseth/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.dynamicseth/depiction.json?v=47deb6f29ed6
+Conflicts: com.whoops.dynamicseth
+Replaces: com.whoops.dynamicseth
+
+Package: xyz.cypwn.dynamicseth
+Name: DynamicSeth
+Version: 1.0.2k
+Architecture: iphoneos-arm64
+Description: DynamicSeth 是一个非常酷的调整，可以为运行 iOS 15-26 的有或没有刘海的设备提供动态岛体验，我猜你可以将其称为动态刘海。它有很多功能，而且每一项功能都是完全可定制的。由trwmd34破解，简单汉化，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: CyPwn
+Author: Whoops!
+Section: 插件
+Depends: firmware (>= 15.0), firmware (<< 19.0), mobilesubstrate | ellekit, preferenceloader
+Filename: pool/old/xyz.cypwn.dynamicseth_1.0.2k_iphoneos-arm64.deb
+Size: 466920
+MD5sum: 5497a01ad204bacb55ccb00ed1113bd0
+SHA1: 2072f8852710a4d3dabe07ad411a98301c478a92
+SHA256: 6648d0086c49f96179c34fca10867ce756b07d9f79f6d4256e758198923cd40f
+Icon: https://oliixwxiilo.github.io/assets/icons/DynamicSeth.png?v=7271c021a31d
+Depiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.dynamicseth/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.dynamicseth/depiction.json?v=47deb6f29ed6
+Conflicts: com.whoops.dynamicseth
+Replaces: com.whoops.dynamicseth
+
+Package: xyz.cypwn.panoramicview
+Name: PanoramicView
+Version: 1.0.16
+Architecture: iphoneos-arm64
+Description: 让两个应用程序保持全尺寸打开，并通过一次滑动在它们之间移动。一个占据了整个屏幕，而另一个则在边缘等待，由spy_g破解，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: CyPwn
+Author: 82Flex
+Section: 插件
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: pool/old/xyz.cypwn.panoramicview_1.0.16_iphoneos-arm64.deb
+Size: 719272
+MD5sum: 688db151558e5740fe432ba635be3907
+SHA1: 3d65dce8b2dcfecccf1fc997946038b99a814b70
+SHA256: 8fa73e9096c1a7dae0deefcf767d7a515025665681818f31f8b28bcb624906a6
+Icon: https://oliixwxiilo.github.io/assets/icons/PanoramicView.png?v=6699bf19c394
+Depiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.panoramicview/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.panoramicview/depiction.json?v=a5426f2c198d
+
+Package: xyz.cypwn.panoramicview
+Name: PanoramicView
+Version: 1.1.5k
+Architecture: iphoneos-arm64
+Description: 让两个应用程序保持全尺寸打开，并通过一次滑动在它们之间移动。一个占据了整个屏幕，而另一个则在边缘等待，由trwmd34破解，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: CyPwn
+Author: 82Flex
+Section: 插件
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: pool/old/xyz.cypwn.panoramicview_1.1.5k_iphoneos-arm64.deb
+Size: 783680
+MD5sum: f90d78c5afb7dcea9b362f5af0a591e4
+SHA1: b72e2c7c12a9903e74390719c5f2b0c10321c813
+SHA256: 98df574906e721cbdb395844e5faa0eb693ea6fdd08b0d51c796f5535bc11b82
+Icon: https://oliixwxiilo.github.io/assets/icons/PanoramicView.png?v=6699bf19c394
+Depiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.panoramicview/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.panoramicview/depiction.json?v=a5426f2c198d
+
+Package: xyz.cypwn.panoramicview
+Name: PanoramicView
+Version: 1.2.1k
+Architecture: iphoneos-arm64
+Description: 让两个应用程序保持全尺寸打开，并通过一次滑动在它们之间移动。一个占据了整个屏幕，而另一个则在边缘等待，由trwmd34破解，仅供交流使用，请勿非法传播用于商业目的
+Maintainer: CyPwn
+Author: 82Flex
+Section: 插件
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: pool/old/xyz.cypwn.panoramicview_1.2.1k_iphoneos-arm64.deb
+Size: 905520
+MD5sum: d3a1530741292175f86b4b3097938569
+SHA1: 62ba7ff2773fce67d84dbd151a8d4be89bfb1996
+SHA256: 605e939060db544351856ffacc830be9e92522604ac9a7ae80d05a92ec992e8b
+Icon: https://oliixwxiilo.github.io/assets/icons/PanoramicView.png?v=6699bf19c394
+Depiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.panoramicview/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.panoramicview/depiction.json?v=a5426f2c198d
+
+Package: xyz.cypwn.tethera
+Name: Tethera
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Description: 在iPhone上启用个人热点，由trwmd34破解。仅供交流使用，请勿非法传播用于商业目的
+Maintainer: CyPwn
+Author: AADiOS
+Section: 插件
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: pool/old/xyz.cypwn.tethera_1.2.0_iphoneos-arm64.deb
+Size: 2411260
+MD5sum: ab42714dc4f03a00c083d4bdbc7e747f
+SHA1: bb6cc817700cb2298b2ffc1ac6059cba4bf8c783
+SHA256: 96bad5b16279661b92db19bbcabe815332939e34b00206d4df14a8329e482f76
+Icon: https://oliixwxiilo.github.io/assets/icons/Tethera.png?v=a0c687881136
+Depiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.tethera/index.html
+SileoDepiction: https://oliixwxiilo.github.io/depictions/xyz.cypwn.tethera/depiction.json?v=d423a92882da
+Homepage: https://tethera.aadios.dev
 

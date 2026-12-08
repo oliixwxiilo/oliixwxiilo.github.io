@@ -1,0 +1,75 @@
+{
+  "minVersion": "0.4",
+  "tintColor": "#D65A45",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "DynamicSeth"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "DynamicSeth 是一个非常酷的调整，可以为运行 iOS 15-26 的有或没有刘海的设备提供动态岛体验，我猜你可以将其称为动态刘海。它有很多功能，而且每一项功能都是完全可定制的。由julioverne破解，简单汉化，仅供交流使用，请勿非法传播用于商业目的"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "当前版本",
+          "text": "1.0.3k"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "安装包大小",
+          "text": "530.2 KB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持的系统",
+          "text": "安装包未注明"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.3"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复了大量问题，并进行了多项优化，减少错误和崩溃。\n- 新增多项正常模式与测试模式功能。\n- 改进用户界面。\n- 内置 RootHide 支持，并支持 iOS 27。\n- 包含更多功能与改进。"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.2"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 添加许多新功能\n- 支持 iOS 26\n- 新增实验性内容测试模式\n- 更多功能与改进"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.1"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 支持 iOS 18\n- 修改按住手势\n- 新增“实验”类别，包含所有应用程序的实时活动、音量 HUD、改进的运动和模糊、高级手电筒自定义、现代凹口样式等功能\n- 错误修复和优化\n- 更多功能与改进"
+        }
+      ]
+    }
+  ],
+  "class": "DepictionTabView",
+  "headerImage": "https://oliixwxiilo.github.io/assets/icons/DynamicSeth.png?v=7271c021a31d"
+}
