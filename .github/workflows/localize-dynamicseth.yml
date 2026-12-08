@@ -1,0 +1,87 @@
+name: Localize DynamicSeth without changing package metadata
+
+on:
+  push:
+    branches:
+      - work/dynamicseth-translation
+    paths:
+      - localization/dynamicseth-zh.json
+      - .github/workflows/localize-dynamicseth.yml
+
+permissions:
+  contents: write
+
+jobs:
+  localize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: work/dynamicseth-translation
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Install package index tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y dpkg-dev
+
+      - name: Localize preference plists and rebuild the same DEB
+        shell: bash
+        run: |
+          set -euo pipefail
+          DEB="pool/main/xyz.cypwn.dynamicseth_1.0.3k_iphoneos-arm64.deb"
+          TMP="$(mktemp -d)"
+          trap 'rm -rf "$TMP"' EXIT
+          cp "$DEB" "$TMP/original.deb"
+          dpkg-deb -R "$TMP/original.deb" "$TMP/root"
+
+          python3 - "$TMP/root" localization/dynamicseth-zh.json <<'PY'
+          import json, pathlib, plistlib, sys
+          root = pathlib.Path(sys.argv[1])
+          mapping = json.loads(pathlib.Path(sys.argv[2]).read_text(encoding="utf-8"))
+          bundle = root / "var/jb/Library/PreferenceBundles/DynamicSethPrefs.bundle"
+          def translate(value):
+              if isinstance(value, str):
+                  return mapping.get(value, value)
+              if isinstance(value, list):
+                  return [translate(item) for item in value]
+              if isinstance(value, dict):
+                  return {key: translate(item) for key, item in value.items()}
+              return value
+          files = sorted(bundle.glob("*.plist"))
+          if not files:
+              raise SystemExit("DynamicSeth preference plist files not found")
+          for path in files:
+              with path.open("rb") as stream:
+                  data = plistlib.load(stream)
+              data = translate(data)
+              with path.open("wb") as stream:
+                  plistlib.dump(data, stream, fmt=plistlib.FMT_BINARY, sort_keys=False)
+          print(f"Localized {len(files)} preference plist files")
+          PY
+
+          dpkg-deb --build --root-owner-group "$TMP/root" "$TMP/localized.deb"
+          for field in Package Version Name Description Maintainer Author Architecture Depends; do
+            before="$(dpkg-deb -f "$TMP/original.deb" "$field")"
+            after="$(dpkg-deb -f "$TMP/localized.deb" "$field")"
+            test "$before" = "$after" || { echo "Package metadata changed: $field" >&2; exit 1; }
+          done
+          install -m 0644 "$TMP/localized.deb" "$DEB"
+          sha256sum "$DEB"
+          dpkg-deb -f "$DEB" Package Version Name Description
+
+      - name: Rebuild repository indexes and depictions
+        run: python3 scripts/build-repository.py
+
+      - name: Commit localized package and refreshed indexes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pool/main/xyz.cypwn.dynamicseth_1.0.3k_iphoneos-arm64.deb Packages Release dists depictions
+          if git diff --cached --quiet; then
+            echo "No repository changes to commit"
+            exit 0
+          fi
+          git commit -m "Integrate Chinese localization into original DynamicSeth DEB"
+          git push origin HEAD:work/dynamicseth-translation
