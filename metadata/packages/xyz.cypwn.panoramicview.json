@@ -89,11 +89,5 @@
         "初次发布。"
       ]
     }
-  ],
-  "旧版本下载": [
-    {
-      "版本": "1.2.1k",
-      "安装包路径": "pool/old/xyz.cypwn.panoramicview_1.2.1k_iphoneos-arm64.deb"
-    }
   ]
 }
