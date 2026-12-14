@@ -103,11 +103,12 @@
 
 1. 扫描 `pool/main/` 和 `pool/old/` 中的 `.deb` 文件。
 2. 读取安装包控制信息，检查包标识、版本和架构。
-3. 自动关联图标，并读取可选的 JSON 插件资料。\n4. 自动计算安装包大小，并从安装包控制信息读取系统要求与架构。
-4. 生成 Sileo 插件详情 JSON 和网页详情页。
-5. 生成 `Packages`、`Packages.gz`、`Packages.xz`，并将常见软件包分类名称转换为中文（例如 Tweaks 显示为“插件”、Themes 显示为“主题”、RootHide 显示为“隐根插件”、Rootless 显示为“无根插件”）。
-6. 重新生成 `Release` 文件及对应校验哈希。
-7. 将仓库内容部署到 GitHub Pages。
+3. 自动关联图标，并读取可选的 JSON 插件资料。
+4. 自动计算安装包大小，并从安装包控制信息读取系统要求与架构。
+5. 生成 Sileo 插件详情 JSON 和网页详情页。
+6. 生成 `Packages`、`Packages.gz`、`Packages.xz`，并将常见软件包分类名称转换为中文显示。
+7. 重新生成 `Release` 文件及对应校验哈希。
+8. 将仓库内容部署到 GitHub Pages。
 
 插件分类以 DEB 内部 Control 的 `Section` 字段为准；整理仓库时不会擅自更改。当前支持 `iphoneos-arm64`、`iphoneos-arm64e` 和 `all` 三种安装包架构。构建程序会分别生成 `binary-iphoneos-arm64` 与 `binary-iphoneos-arm64e` 索引；架构为 `all` 的通用安装包会同时加入两个索引。根目录的扁平兼容索引同时包含 arm64 与 arm64e 记录，并在根目录 Release 中声明两种架构；APT 会按设备架构筛选。标准 dists 架构索引仍然彼此独立，不会互相混入。其他架构的安装包会被跳过。如果仓库中没有可发布的支持架构安装包，或发现重复的软件包版本，构建会报错并停止部署。
 
