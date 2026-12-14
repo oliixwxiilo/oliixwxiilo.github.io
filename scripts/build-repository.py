@@ -82,6 +82,19 @@ def find_package_icon(package_id, control, meta):
 
     control_icon = str(control.get("Icon") or "").strip()
     if control_icon:
+        parts = urlsplit(control_icon)
+        repo_host = urlsplit(BASE_URL).netloc.lower()
+        # If Control points to this repository's own icon directory, use the
+        # package-ID English alias when available. The DEB itself remains
+        # untouched; only the generated repository index uses the alias URL.
+        if parts.netloc.lower() == repo_host and parts.path.startswith("/assets/icons/"):
+            icon_dir = ROOT / "assets" / "icons"
+            for extension in (".png", ".jpg", ".jpeg", ".webp"):
+                alias = icon_dir / f"{package_id}{extension}"
+                if alias.is_file():
+                    selected = alias.relative_to(ROOT).as_posix()
+                    print(f"使用英文包标识图标：{package_id} -> {selected}（原 Control 图标保留）")
+                    return selected
         print(f"使用 DEB control 指定图标：{package_id} -> {control_icon}")
         return ""
 
