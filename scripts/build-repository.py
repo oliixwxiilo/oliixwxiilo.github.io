@@ -63,16 +63,21 @@ def normalize_icon_key(value):
 
 def find_package_icon(package_id, control, meta):
     """Find an icon without requiring a per-package JSON file."""
-    icon_dir = ROOT / "assets" / "icons"
-    if not icon_dir.exists():
-        return ""
-
-    # An explicitly configured, existing icon always wins.
+    # Priority: valid metadata icon > DEB control Icon URL > automatic local matching.
     configured = str(meta.get("插件图标") or "").strip()
     if configured and (ROOT / configured).is_file():
         return configured
     if configured:
-        print(f"提示：资料中指定的图标不存在，尝试自动匹配：{configured}")
+        print(f"提示：资料中指定的图标不存在，继续检查 DEB control Icon：{configured}")
+
+    control_icon = str(control.get("Icon") or "").strip()
+    if control_icon:
+        print(f"使用 DEB control 指定图标：{package_id} -> {control_icon}")
+        return ""
+
+    icon_dir = ROOT / "assets" / "icons"
+    if not icon_dir.exists():
+        return ""
 
     candidates = [
         package_id,
@@ -241,7 +246,7 @@ def write_depiction(package_id, control, meta, deb_size):
         ],
         "class": "DepictionTabView"
     }
-    if icon_exists:
+    if icon_url:
         depiction["headerImage"] = icon_url
     (folder / "depiction.json").write_text(
         json.dumps(depiction, ensure_ascii=False, indent=2) + "\n",
