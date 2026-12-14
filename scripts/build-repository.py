@@ -11,7 +11,7 @@ import re
 import subprocess
 import sys
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit, urlunsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://oliixwxiilo.github.io"
@@ -54,6 +54,16 @@ def load_metadata():
 
 def public_url(path):
     return BASE_URL + "/" + quote(path.as_posix(), safe="/-._~")
+
+
+def normalize_icon_url(value):
+    """Percent-encode non-ASCII URL path characters while preserving URL structure."""
+    value = str(value or "").strip()
+    if not value:
+        return ""
+    parts = urlsplit(value)
+    encoded_path = quote(parts.path, safe="/-._~%")
+    return urlunsplit((parts.scheme, parts.netloc, encoded_path, parts.query, parts.fragment))
 
 
 def normalize_icon_key(value):
@@ -194,7 +204,7 @@ def write_depiction(package_id, control, meta, deb_size):
     icon_exists = bool(icon_path and (ROOT / icon_path).is_file())
     if icon_path and not icon_exists:
         print(f"提示：图标尚未上传，暂不加入索引：{icon_path}")
-    icon_url = (public_url(Path(icon_path)) + "?v=" + hash_file(ROOT / icon_path, "sha256")[:12]) if icon_exists else control.get("Icon", "")
+    icon_url = (public_url(Path(icon_path)) + "?v=" + hash_file(ROOT / icon_path, "sha256")[:12]) if icon_exists else normalize_icon_url(control.get("Icon", ""))
 
     detail_views = [
         {"class": "DepictionHeaderView", "title": name},
