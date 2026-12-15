@@ -4,7 +4,19 @@
   "itemCornerRadius": 12,
   "banners": [
     {
-      "url": "https://oliixwxiilo.github.io/assets/banner/chouxiangpai-banner.png",
+      "url": "https://oliixwxiilo.github.io/assets/banner/banner-01.png",
+      "title": "",
+      "hideShadow": true,
+      "displayText": false
+    },
+    {
+      "url": "https://oliixwxiilo.github.io/assets/banner/banner-02.png",
+      "title": "",
+      "hideShadow": true,
+      "displayText": false
+    },
+    {
+      "url": "https://oliixwxiilo.github.io/assets/banner/banner-03.png",
       "title": "",
       "hideShadow": true,
       "displayText": false
