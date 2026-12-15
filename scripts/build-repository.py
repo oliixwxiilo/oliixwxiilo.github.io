@@ -257,16 +257,23 @@ def write_depiction(package_id, control, meta, deb_size):
             "class": "DepictionMarkdownView",
             "markdown": "\n".join(f"- {line}" for line in bullets) if bullets else "暂无更新说明"
         })
-    if not changelog_views:
-        changelog_views = [{"class": "DepictionMarkdownView", "markdown": "暂无更新日志"}]
+    # 没有更新日志时不生成“更新日志”标签，避免 Sileo 详情页出现空白区域。
+    has_changelog = bool(meta.get("更新日志"))
+
+    tabs = [
+        {"class": "DepictionStackView", "tabname": "详情", "views": detail_views}
+    ]
+    if has_changelog:
+        tabs.append({
+            "class": "DepictionStackView",
+            "tabname": "更新日志",
+            "views": changelog_views
+        })
 
     depiction = {
         "minVersion": "0.4",
         "tintColor": "#D65A45",
-        "tabs": [
-            {"class": "DepictionStackView", "tabname": "详情", "views": detail_views},
-            {"class": "DepictionStackView", "tabname": "更新日志", "views": changelog_views}
-        ],
+        "tabs": tabs,
         "class": "DepictionTabView"
     }
     if icon_url:
@@ -297,7 +304,7 @@ section{{border-bottom:1px solid #8885;padding:8px 0}}
 <b>架构</b><span>{html.escape(architecture)}</span>
 <b>上传日期</b><span>{html.escape(upload_date or "未填写")}</span>
 </div>
-<h2>更新日志</h2>{changelog_html or "<p>暂无更新日志</p>"}
+{('<h2>更新日志</h2>' + changelog_html) if has_changelog else ''}
 </body></html>"""
     (folder / "index.html").write_text(html_doc, encoding="utf-8")
     depiction_path = folder / "depiction.json"
