@@ -1,0 +1,78 @@
+name: 自动同步 Sileo 横幅
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/banner/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sileo-featured-banners
+  cancel-in-progress: false
+
+jobs:
+  update-featured:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 获取仓库文件
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: 自动生成横幅配置
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from urllib.parse import quote
+
+          config_path = Path("sileo-featured.json")
+          config = json.loads(config_path.read_text(encoding="utf-8"))
+
+          banner_dir = Path("assets/banner")
+          extensions = {".png", ".jpg", ".jpeg"}
+          images = sorted(
+              (p for p in banner_dir.iterdir()
+               if p.is_file() and p.suffix.lower() in extensions),
+              key=lambda p: p.name.casefold()
+          )
+
+          config["class"] = "FeaturedBannersView"
+          config.setdefault("itemSize", "{400, 255}")
+          config.setdefault("itemCornerRadius", 12)
+          config["banners"] = [
+              {
+                  "url": "https://oliixwxiilo.github.io/" + quote(p.as_posix()),
+                  "title": "",
+                  "hideShadow": True,
+                  "displayText": False
+              }
+              for p in images
+          ]
+
+          config_path.write_text(
+              json.dumps(config, ensure_ascii=False, indent=2) + "\n",
+              encoding="utf-8"
+          )
+
+          print(f"已同步 {len(images)} 张横幅图片：")
+          for image in images:
+              print(f" - {image}")
+          PY
+
+      - name: 提交更新后的配置
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sileo-featured.json
+          if git diff --cached --quiet; then
+            echo "横幅配置没有变化，无需提交。"
+          else
+            git commit -m "chore: automatically sync Sileo banners"
+            git push origin HEAD:main
+          fi
