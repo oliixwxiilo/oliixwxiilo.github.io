@@ -1,6 +1,6 @@
 {
   "class": "FeaturedBannersView",
-  "itemSize": "{400, 255}",
+  "itemSize": "{263, 148}",
   "itemCornerRadius": 12,
   "banners": [
     {
