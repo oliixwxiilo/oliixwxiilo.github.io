@@ -1,0 +1,13 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{263, 148}",
+  "itemCornerRadius": 10,
+  "banners": [
+    {
+      "url": "https://oliixwxiilo.github.io/assets/banner/chouxiangpai-banner.png",
+      "title": "丑象派",
+      "package": "com.oliixwxiilo.textreplace",
+      "hideShadow": false
+    }
+  ]
+}
