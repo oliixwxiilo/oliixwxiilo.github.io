@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "assets/banner/**"
+      - ".github/workflows/update-featured-banners.yml"
   workflow_dispatch:
 
 permissions:
