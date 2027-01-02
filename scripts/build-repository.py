@@ -220,7 +220,8 @@ def write_depiction(package_id, control, meta, deb_size):
     icon_url = public_url(Path(icon_path)) if icon_exists else normalize_icon_url(control.get("Icon", ""))
 
     detail_views = [
-        {"class": "DepictionHeaderView", "title": name},
+        # Sileo already displays the package name above the depiction tabs.
+        # Do not repeat it inside the “详情” tab.
         {"class": "DepictionMarkdownView", "markdown": description or "暂无介绍"},
         {"class": "DepictionSeparatorView"},
         {"class": "DepictionTableTextView", "title": "当前版本", "text": version},
